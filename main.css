@@ -1,0 +1,26 @@
+body {
+    margin: 0;
+    padding: 16px;
+    font-family: Arial, sans-serif;
+}
+
+.outer {
+    border: 4px dotted blue;
+    border-radius: 16px;
+    padding: 18px;
+    background-color: #efefef;
+}
+
+.middle {
+    border: 3px dashed red;
+    border-radius: 12px;
+    padding: 16px;
+}
+
+.inner {
+    border: 3px solid #1e6fd9;
+    padding: 40px 20px;
+    text-align: center;
+    font-size: 36px;
+    line-height: 1.25;
+}
